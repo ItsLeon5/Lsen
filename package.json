@@ -1,0 +1,2 @@
+{"name":"cambia","version":"1.0.0","type":"module","scripts":{"start":"node server.js"},
+"dependencies":{"cookie-parser":"^1.4.7","express":"^4.21.0","multer":"^1.4.5-lts.1","pg":"^8.13.0","sharp":"^0.33.5","stripe":"^18.0.0"}}
